@@ -19,7 +19,7 @@ nav: notes
 {% else %}
 <ul class="lines">
   {% for post in site.posts %}
-  <li data-tags="{{ post.tags | join: ' ' }}"><span class="d">{{ post.date | date: "%Y-%m-%d" }}</span><span class="t"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
+  <li data-tags="{{ post.tags | join: ' ' }}"><span class="d">{{ post.date | date: "%b %-d, %Y" }}</span><span class="t"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
   {% endfor %}
 </ul>
 <p class="count" id="count">{{ site.posts.size }} items</p>

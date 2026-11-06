@@ -21,14 +21,14 @@ nav: home
     {% if item.collection == "posts" %}{% assign kind = "note" %}{% assign href = item.url | relative_url %}{% assign ext = false %}
     {% elsif item.collection == "projects" %}{% assign kind = "project" %}{% assign href = item.repo %}{% assign ext = true %}
     {% else %}{% assign kind = "free " | append: item.type | default: "resource" %}{% assign href = item.link %}{% assign ext = true %}{% endif %}
-  <li><span class="d">{{ item.date | date: "%Y-%m-%d" }}</span><span class="t"><a href="{{ href }}"{% if ext %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}</a> <span class="k">{{ kind }}</span></span></li>
+  <li><span class="d">{{ item.date | date: "%b %-d, %Y" }}</span><span class="t"><a href="{{ href }}"{% if ext %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}</a> <span class="k">{{ kind }}</span></span></li>
   {% endfor %}
 </ul>
 
 <h2>Notes</h2>
 <ul class="lines">
   {% for post in site.posts limit: 5 %}
-  <li><span class="d">{{ post.date | date: "%Y-%m-%d" }}</span><span class="t"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
+  <li><span class="d">{{ post.date | date: "%b %-d, %Y" }}</span><span class="t"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span></li>
   {% endfor %}
 </ul>
 <a class="section-link" href="{{ '/notes/' | relative_url }}">All notes →</a>
