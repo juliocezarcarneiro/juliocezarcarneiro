@@ -1,50 +1,79 @@
 ## Julio Carneiro
 
-**Data Analytics** · Toronto
+I help businesses find where margin is leaking and what to fix first.
 
-I'm a data analyst. I turn operational and financial data into decisions: where margin is leaking, which costs are growing, and what to fix first. I work in Tableau, SQL, Python and Excel, and I am available for freelance and contract work.
+**Data Analytics** · Toronto · English and Portuguese · Available for freelance and contract work
 
-[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) &nbsp;·&nbsp; [Email](mailto:juliocezarcarneiro@outlook.com) &nbsp;·&nbsp; [Resume (PDF)](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/resume-julio-carneiro.pdf)
+[LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) &nbsp;·&nbsp; [Email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) &nbsp;·&nbsp; [Tableau Public](https://public.tableau.com/app/profile/julio.carneiro) &nbsp;·&nbsp; [Resume (PDF)](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/resume-julio-carneiro.pdf)
 
 ---
 
-### Featured projects
+### Case studies
 
-| | Project | The question | Result | Links |
-|---|---|---|---|---|
-| `Jul 2026` | **[Canada–Brazil Trade Opportunities](https://github.com/juliocezarcarneiro/canada-brazil-trade-report)** | Where is trade growing, and what comes next? Executive report for FCBB with Statistics Canada data, provincial concentration and a 2026 forecast. | CAD $14.5B, +16.0% | [Report](https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf) · [Code](https://github.com/juliocezarcarneiro/canada-brazil-trade-report) |
-| `May 2026` | **[Operations Profitability & Cost Optimization](https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization)** | Why did a restaurant group's gross margin fall while revenue held? Traced it to a +14.85% March cost spike and two underperforming locations. | Margin 31.45% → 24.41% | [Dashboard](https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary) · [Code](https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization) |
-| `Apr 2026` | **[TechFlow CFO Dashboard](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow)** | What is driving the revenue gap? Revenue, budget variance and cash flow for a CFO; Sales and Engineering explain a $12.3M gap. | $110.2M, −10.1% vs budget | [Report](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-inc-dashboard.pdf) · [Code](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow) |
-| `Nov 2025` | **[Data Cleaning Template](https://github.com/juliocezarcarneiro/data-cleaning-template)** | Can cleaning be repeatable? A 10 step pandas workflow that writes a before and after data quality report on every run. | Missing cells 25 → 2 | [Code](https://github.com/juliocezarcarneiro/data-cleaning-template) |
-| `Jun 2025` | **[Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model)** | Which model predicts risk best? Team project comparing four models on 253,680 CDC survey responses, deployed as a web app. | 91% accuracy | [Demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Code](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/operations-profitability.jpg" alt="Operations profitability dashboard: revenue, cost, profit, margin and waste" width="100%"></a>
+<h4><a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Operations Profitability &amp; Cost Optimization</a></h4>
+<b>Question</b> Why did a restaurant group's gross margin fall while revenue held?<br>
+<b>Answer</b> A +14.85% March cost spike and two underperforming locations.<br>
+<b>Result</b> <code>31.45% → 24.41% margin</code><br>
+<sub>SQL · Python · Tableau &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary">Dashboard</a> · <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Code</a> &nbsp;|&nbsp; May 2026</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/techflow-cfo.jpg" alt="TechFlow executive financial dashboard: net profit, budget variance, margin and revenue" width="100%"></a>
+<h4><a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">TechFlow CFO Dashboard</a></h4>
+<b>Question</b> What is driving the revenue gap against budget?<br>
+<b>Answer</b> Sales and Engineering explain a $12.3M gap.<br>
+<b>Result</b> <code>$110.2M revenue, −10.1% vs budget</code><br>
+<sub>Looker Studio · Python &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-inc-dashboard.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">Code</a> &nbsp;|&nbsp; Apr 2026</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/canada-brazil-trade.jpg" alt="Chart: Canada's exports and imports with Brazil reached record levels in 2025" width="100%"></a>
+<h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada–Brazil Trade Opportunities</a></h4>
+<b>Question</b> Where is trade growing, and what comes next?<br>
+<b>Answer</b> Executive report for FCBB: growth drivers, provincial concentration and a 2026 forecast.<br>
+<b>Result</b> <code>CAD $14.5B, +16.0%</code><br>
+<sub>Python · pandas · Statistics Canada &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Code</a> &nbsp;|&nbsp; Jul 2026</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/juliocezarcarneiro/data-cleaning-template"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/data-cleaning.jpg" alt="Data quality report before and after cleaning: missing cells from 25 to 2" width="100%"></a>
+<h4><a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Data Cleaning Template</a></h4>
+<b>Question</b> Can cleaning be repeatable and auditable?<br>
+<b>Answer</b> A 10 step pandas workflow that writes a before and after quality report on every run.<br>
+<b>Result</b> <code>Missing cells 25 → 2</code><br>
+<sub>Python · pandas &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Code</a> &nbsp;|&nbsp; Nov 2025</sub>
+</td>
+</tr>
+</table>
 
-<details>
-<summary><b>More projects</b> (in progress and earlier work)</summary>
-<br>
+**More projects**
 
-| | Project | What it is | Tools |
+| | Project | What it is | Links |
 |---|---|---|---|
-| `Jan 2026` | [E-Commerce Customer Analytics](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/e-commerce-conversion-analytics) | RFM segmentation and market basket analysis on 500k+ online retail transactions. *In progress.* | Python |
-| `Jun 2025` | [Automated Sales Reporting](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/automated-sales-reporting-system) | Pipeline that generates daily sales and KPI briefings as HTML, PDF and email. *In progress.* | Python, SQL |
-| `2025` | [Global Wealth and Wellbeing](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) | Team project. Interactive dashboard and maps comparing GDP, health spending and inequality across countries ([live dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html)). | JavaScript, Leaflet, Plotly, MongoDB |
-| `May 2025` | [Home Sales Analysis](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/home-sales-analysis) | Parquet partitions and cache optimization in SparkSQL for real estate price insights. | PySpark, SQL |
-| `May 2025` | [Funding Success Predictor](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/machine-learning/bootcamp/deep-learning-challenge) | Neural network that predicts which charity funding applications succeed, compared with a tuned XGBoost model. | Python |
-| `May 2025` | [Credit Risk Classification](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/machine-learning/bootcamp/credit-risk-classification) | Classifies healthy and high risk loans for a peer to peer lender using imbalanced lending data. | Python |
+| `Jun 2025` | [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) | Team project. Four models compared on 253,680 CDC survey responses; 91% accuracy, deployed as a web app. | [Demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Code](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) |
+| `2025` | [Global Wealth and Wellbeing](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) | Team project. Interactive dashboard and maps comparing GDP, health spending and inequality across countries. | [Dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html) · [Code](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) |
 
-All earlier coursework and foundations are in the [training archive](https://github.com/juliocezarcarneiro/data-analytics-learning).
-
-</details>
+**Currently building:** customer segmentation on 500k+ retail transactions, with RFM and market basket analysis ([in progress](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/e-commerce-conversion-analytics)). Coursework and foundations are in the [training archive](https://github.com/juliocezarcarneiro/data-analytics-learning).
 
 ---
+
+### Experience
+
+| | |
+|---|---|
+| **FCBB** | Trade and community survey reports for leadership, in English and Portuguese |
+| **Consulting** | Business consulting projects |
+| **Teaching** | Professor in Brazil before moving to Canada |
+| **Education** | Data Analytics, Business Management and Consulting |
 
 ### What I work on
 
 - **Profitability and cost analysis**: where margin leaks and which costs are growing
 - **KPI reporting and executive dashboards**: one page that answers the question
 - **Data cleaning, validation and automated reports**: the same report every week, without manual work
-- **Dashboards** in Tableau, plus Looker Studio and Excel
-
-I start from the business question, find the number that matters, and present it so it can be acted on.
 
 ---
 
@@ -61,6 +90,4 @@ I start from the business question, find the number that matters, and present it
 
 ---
 
-<sub>**Tools** Tableau · SQL (PostgreSQL) · Python (pandas) · Excel · Looker Studio &nbsp;&nbsp;|&nbsp;&nbsp; **Education** Data Analytics, Business Management and Consulting &nbsp;&nbsp;|&nbsp;&nbsp; **Based in** Toronto, Ontario</sub>
-
-<sub>Available for freelance and contract work: Tableau dashboards, SQL analysis and reporting projects. The quickest way to reach me is [email](mailto:juliocezarcarneiro@outlook.com) or [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/).</sub>
+<sub>**Tools** Tableau · SQL (PostgreSQL) · Python (pandas) · Excel · Looker Studio &nbsp;&nbsp;|&nbsp;&nbsp; **Based in** Toronto, Ontario &nbsp;&nbsp;|&nbsp;&nbsp; **Work with me** Tableau dashboards, SQL analysis and reporting projects: [email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) or [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/)</sub>
