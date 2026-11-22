@@ -7,7 +7,7 @@ Your GitHub profile is now the portfolio. Everything shows on github.com/julioce
 2. In `README.md`, add one line at the top of **Notes**: `` `Nov 4, 2026` &nbsp;[Title](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/notes/FILE.md) ``
 
 **New project**
-The four case study cards are the best work. To feature a new project, put a 1200 x 700 image in `assets/cards/`, copy one card block (`<td> ... </td>`) in `README.md` and change its image, title, question, answer, result and links. Move the card it replaces into the **More projects** table as one row. Smaller projects go straight into **More projects**.
+The four case study cards are the best work. To feature a new project, add a 1200 x 600 icon card PNG to `assets/cards/` (same style: grey tile, white circle, one dark line icon from lucide.dev), copy one card block (`<td> ... </td>`) in `README.md` and change its image, title, question, answer, result and links. Move the card it replaces into the **More projects** table as one row. Smaller projects go straight into **More projects**.
 
 **New free resource**
 Add a line under **Free resources** in `README.md`.

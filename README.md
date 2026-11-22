@@ -2,7 +2,7 @@
 
 I help businesses find where margin is leaking and what to fix first.
 
-**Data Analytics** · Toronto · English and Portuguese · Available for freelance and contract work
+**Data Analytics** · Toronto
 
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) &nbsp;·&nbsp; [Email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) &nbsp;·&nbsp; [Tableau Public](https://public.tableau.com/app/profile/julio.carneiro) &nbsp;·&nbsp; [Resume (PDF)](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/resume-julio-carneiro.pdf)
 
@@ -13,7 +13,7 @@ I help businesses find where margin is leaking and what to fix first.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/operations-profitability.jpg" alt="Operations profitability dashboard: revenue, cost, profit, margin and waste" width="100%"></a>
+<a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/operations-profitability.png" alt="Falling margin icon" width="100%"></a>
 <h4><a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Operations Profitability &amp; Cost Optimization</a></h4>
 <b>Question</b> Why did a restaurant group's gross margin fall while revenue held?<br>
 <b>Answer</b> A +14.85% March cost spike and two underperforming locations.<br>
@@ -21,7 +21,7 @@ I help businesses find where margin is leaking and what to fix first.
 <sub>SQL · Python · Tableau &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary">Dashboard</a> · <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Code</a> &nbsp;|&nbsp; May 2026</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/techflow-cfo.jpg" alt="TechFlow executive financial dashboard: net profit, budget variance, margin and revenue" width="100%"></a>
+<a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/techflow-cfo.png" alt="Budget gauge icon" width="100%"></a>
 <h4><a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">TechFlow CFO Dashboard</a></h4>
 <b>Question</b> What is driving the revenue gap against budget?<br>
 <b>Answer</b> Sales and Engineering explain a $12.3M gap.<br>
@@ -31,7 +31,7 @@ I help businesses find where margin is leaking and what to fix first.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/canada-brazil-trade.jpg" alt="Chart: Canada's exports and imports with Brazil reached record levels in 2025" width="100%"></a>
+<a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/canada-brazil-trade.png" alt="Cargo ship icon" width="100%"></a>
 <h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada–Brazil Trade Opportunities</a></h4>
 <b>Question</b> Where is trade growing, and what comes next?<br>
 <b>Answer</b> Executive report for FCBB: growth drivers, provincial concentration and a 2026 forecast.<br>
@@ -39,7 +39,7 @@ I help businesses find where margin is leaking and what to fix first.
 <sub>Python · pandas · Statistics Canada &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Code</a> &nbsp;|&nbsp; Jul 2026</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/data-cleaning-template"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/data-cleaning.jpg" alt="Data quality report before and after cleaning: missing cells from 25 to 2" width="100%"></a>
+<a href="https://github.com/juliocezarcarneiro/data-cleaning-template"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/data-cleaning.png" alt="Cleaning brush icon" width="100%"></a>
 <h4><a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Data Cleaning Template</a></h4>
 <b>Question</b> Can cleaning be repeatable and auditable?<br>
 <b>Answer</b> A 10 step pandas workflow that writes a before and after quality report on every run.<br>
@@ -64,7 +64,7 @@ I help businesses find where margin is leaking and what to fix first.
 
 | | |
 |---|---|
-| **FCBB** | Trade and community survey reports for leadership, in English and Portuguese |
+| **FCBB** | Trade and community survey reports for leadership |
 | **Consulting** | Business consulting projects |
 | **Teaching** | Professor in Brazil before moving to Canada |
 | **Education** | Data Analytics, Business Management and Consulting |
