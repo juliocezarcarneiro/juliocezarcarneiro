@@ -1,4 +1,21 @@
-# How to post on the site
+# How to post (GitHub profile)
+
+Your GitHub profile is now the portfolio. Everything shows on github.com/juliocezarcarneiro from `README.md`.
+
+**New note**
+1. Add a file in `notes/`, named `YEAR-MONTH-DAY-short-title.md`. Start it with `# Title`, a date line, then the text.
+2. In `README.md`, add one line at the top of **Notes**: `` `Nov 4, 2026` &nbsp;[Title](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/notes/FILE.md) ``
+
+**New project**
+Add a row at the top of the **Featured projects** table in `README.md` (date, project link, the question, result, links). Move the oldest featured row into **More projects**.
+
+**New free resource**
+Add a line under **Free resources** in `README.md`.
+
+---
+
+# Website instructions (old, for the GitHub Pages site)
+
 
 Everything is a small text file. Add one on GitHub (**Add file → Create new file**), click **Commit changes**, and the site updates in about a minute. New items appear on **Latest** automatically.
 
