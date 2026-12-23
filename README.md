@@ -2,7 +2,7 @@
 
 I help businesses find where margin is leaking and what to fix first.
 
-**Data Analytics** · Toronto
+Data Analytics · Toronto
 
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) &nbsp;·&nbsp; [Email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) &nbsp;·&nbsp; [Tableau Public](https://public.tableau.com/app/profile/julio.carneiro) &nbsp;·&nbsp; [Resume (PDF)](https://github.com/juliocezarcarneiro/juliocezarcarneiro/blob/main/resume-julio-carneiro.pdf)
 
@@ -36,7 +36,7 @@ Traced a $12.3M revenue gap against budget to Sales and Engineering, giving the 
 </tr>
 </table>
 
-**More projects**
+### More projects
 
 | | Project | What it is | Links |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Traced a $12.3M revenue gap against budget to Sales and Engineering, giving the 
 | `Jun 2025` | [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) | Team project. Four models compared on 253,680 CDC survey responses. 91% accuracy, live as a web app. | [Demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Code](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) |
 | `2025` | [Global Wealth and Wellbeing](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) | Team project. Interactive dashboard and maps comparing GDP, health spending and inequality across countries. | [Dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html) · [Code](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) |
 
-**Currently building:** customer segmentation on 500k+ retail transactions, with RFM and market basket analysis ([in progress](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/e-commerce-conversion-analytics)). Coursework and foundations are in the [training archive](https://github.com/juliocezarcarneiro/data-analytics-learning).
+Currently building: customer segmentation on 500k+ retail transactions, with RFM and market basket analysis ([in progress](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/e-commerce-conversion-analytics)). Coursework and foundations are in the [training archive](https://github.com/juliocezarcarneiro/data-analytics-learning).
 
 ---
 
@@ -52,16 +52,16 @@ Traced a $12.3M revenue gap against budget to Sales and Engineering, giving the 
 
 | | |
 |---|---|
-| **FCBB** | Trade and community survey reports for leadership |
-| **Consulting** | Business consulting projects |
-| **Teaching** | Professor in Brazil before moving to Canada |
-| **Education** | Data Analytics, Business Management and Consulting |
+| FCBB | Trade and community survey reports for leadership |
+| Consulting | Business consulting projects |
+| Teaching | Professor in Brazil before moving to Canada |
+| Education | Data Analytics, Business Management and Consulting |
 
 ### What I work on
 
-- **Profitability and cost analysis**: where margin leaks and which costs are growing
-- **KPI reporting and executive dashboards**: one page that answers the question
-- **Data cleaning, validation and automated reports**: the same report every week, without manual work
+- Profitability and cost analysis: where margin leaks and which costs are growing
+- KPI reporting and executive dashboards: one page that answers the question
+- Data cleaning, validation and automated reports: the same report every week, without manual work
 
 ---
 
@@ -78,4 +78,4 @@ Traced a $12.3M revenue gap against budget to Sales and Engineering, giving the 
 
 ---
 
-<sub>**Tools** Tableau · SQL (PostgreSQL) · Python (pandas) · Excel · Looker Studio &nbsp;&nbsp;|&nbsp;&nbsp; **Based in** Toronto, Ontario &nbsp;&nbsp;|&nbsp;&nbsp; **Work with me** Tableau dashboards, SQL analysis and reporting projects: [email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) or [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/)</sub>
+<sub>Tools: Tableau · SQL (PostgreSQL) · Python (pandas) · Excel · Looker Studio &nbsp;&nbsp;|&nbsp;&nbsp; Based in: Toronto, Ontario &nbsp;&nbsp;|&nbsp;&nbsp; Work with me: Tableau dashboards, SQL analysis and reporting projects: [email](mailto:juliocezarcarneiro@outlook.com?subject=Project%20inquiry) or [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/)</sub>
