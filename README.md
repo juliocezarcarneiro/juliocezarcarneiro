@@ -17,7 +17,7 @@ I help businesses find where margin is leaking and what to fix first.
 <h4><a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Operations Profitability &amp; Cost Optimization</a></h4>
 <b>Question</b> Why did a restaurant group's gross margin fall while revenue held?<br>
 <b>Answer</b> A +14.85% March cost spike and two underperforming locations.<br>
-<b>Result</b> <code>31.45% → 24.41% margin</code><br>
+<b>Result</b> <code>Margin 31.45% to 24.41%</code><br>
 <sub>SQL · Python · Tableau &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary">Dashboard</a> · <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Code</a> &nbsp;|&nbsp; May 2026</sub>
 </td>
 <td width="50%" valign="top">
@@ -25,14 +25,14 @@ I help businesses find where margin is leaking and what to fix first.
 <h4><a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">TechFlow CFO Dashboard</a></h4>
 <b>Question</b> What is driving the revenue gap against budget?<br>
 <b>Answer</b> Sales and Engineering explain a $12.3M gap.<br>
-<b>Result</b> <code>$110.2M revenue, −10.1% vs budget</code><br>
+<b>Result</b> <code>$110.2M revenue, 10.1% below budget</code><br>
 <sub>Looker Studio · Python &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-inc-dashboard.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">Code</a> &nbsp;|&nbsp; Apr 2026</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/canada-brazil-trade.png" alt="Cargo ship icon" width="100%"></a>
-<h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada–Brazil Trade Opportunities</a></h4>
+<h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada and Brazil Trade Opportunities</a></h4>
 <b>Question</b> Where is trade growing, and what comes next?<br>
 <b>Answer</b> Executive report for FCBB: growth drivers, provincial concentration and a 2026 forecast.<br>
 <b>Result</b> <code>CAD $14.5B, +16.0%</code><br>
@@ -43,7 +43,7 @@ I help businesses find where margin is leaking and what to fix first.
 <h4><a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Data Cleaning Template</a></h4>
 <b>Question</b> Can cleaning be repeatable and auditable?<br>
 <b>Answer</b> A 10 step pandas workflow that writes a before and after quality report on every run.<br>
-<b>Result</b> <code>Missing cells 25 → 2</code><br>
+<b>Result</b> <code>Missing cells 25 to 2</code><br>
 <sub>Python · pandas &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Code</a> &nbsp;|&nbsp; Nov 2025</sub>
 </td>
 </tr>
