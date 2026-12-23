@@ -8,43 +8,30 @@ I help businesses find where margin is leaking and what to fix first.
 
 ---
 
-### Case studies
+### Top projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/operations-profitability.png" alt="Falling margin icon" width="100%"></a>
-<h4><a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Operations Profitability &amp; Cost Optimization</a></h4>
-<b>Question</b> Why did a restaurant group's gross margin fall while revenue held?<br>
-<b>Answer</b> A +14.85% March cost spike and two underperforming locations.<br>
-<b>Result</b> <code>Margin 31.45% to 24.41%</code><br>
-<sub>SQL · Python · Tableau &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary">Dashboard</a> · <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Code</a> &nbsp;|&nbsp; May 2026</sub>
+<h4><a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Restaurant Profitability</a></h4>
+Found why a restaurant group's margin fell from 31.45% to 24.41% while sales held: one March cost spike and two weak locations.<br><br>
+<sub>SQL · Python · Tableau · May 2026</sub><br>
+<sub><a href="https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary">Tableau dashboard</a> · <a href="https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization">Code</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/techflow-cfo.png" alt="Budget gauge icon" width="100%"></a>
-<h4><a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">TechFlow CFO Dashboard</a></h4>
-<b>Question</b> What is driving the revenue gap against budget?<br>
-<b>Answer</b> Sales and Engineering explain a $12.3M gap.<br>
-<b>Result</b> <code>$110.2M revenue, 10.1% below budget</code><br>
-<sub>Looker Studio · Python &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-inc-dashboard.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">Code</a> &nbsp;|&nbsp; Apr 2026</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/canada-brazil-trade.png" alt="Cargo ship icon" width="100%"></a>
-<h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada and Brazil Trade Opportunities</a></h4>
-<b>Question</b> Where is trade growing, and what comes next?<br>
-<b>Answer</b> Executive report for FCBB: growth drivers, provincial concentration and a 2026 forecast.<br>
-<b>Result</b> <code>CAD $14.5B, +16.0%</code><br>
-<sub>Python · pandas · Statistics Canada &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Code</a> &nbsp;|&nbsp; Jul 2026</sub>
+<h4><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Canada and Brazil Trade</a></h4>
+Showed FCBB where CAD $14.5B in trade is growing (up 16%) and which provinces and products to focus on in 2026.<br><br>
+<sub>Python · pandas · Statistics Canada · Jul 2026</sub><br>
+<sub><a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/canada-brazil-trade-report">Code</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/juliocezarcarneiro/data-cleaning-template"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/data-cleaning.png" alt="Cleaning brush icon" width="100%"></a>
-<h4><a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Data Cleaning Template</a></h4>
-<b>Question</b> Can cleaning be repeatable and auditable?<br>
-<b>Answer</b> A 10 step pandas workflow that writes a before and after quality report on every run.<br>
-<b>Result</b> <code>Missing cells 25 to 2</code><br>
-<sub>Python · pandas &nbsp;|&nbsp; <a href="https://github.com/juliocezarcarneiro/data-cleaning-template">Code</a> &nbsp;|&nbsp; Nov 2025</sub>
+<td width="33%" valign="top">
+<a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow"><img src="https://raw.githubusercontent.com/juliocezarcarneiro/juliocezarcarneiro/main/assets/cards/techflow-cfo.png" alt="Budget gauge icon" width="100%"></a>
+<h4><a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">CFO Budget Dashboard</a></h4>
+Traced a $12.3M revenue gap against budget to Sales and Engineering, giving the CFO one page to act on.<br><br>
+<sub>Looker Studio · Python · Apr 2026</sub><br>
+<sub><a href="https://lookerstudio.google.com/reporting/7edc9bf7-a093-4a6d-af91-8fd97fbd6e49">Live dashboard</a> · <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-inc-dashboard.pdf">Report</a> · <a href="https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow">Code</a></sub>
 </td>
 </tr>
 </table>
@@ -53,7 +40,8 @@ I help businesses find where margin is leaking and what to fix first.
 
 | | Project | What it is | Links |
 |---|---|---|---|
-| `Jun 2025` | [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) | Team project. Four models compared on 253,680 CDC survey responses; 91% accuracy, deployed as a web app. | [Demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Code](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) |
+| `Nov 2025` | [Data Cleaning Template](https://github.com/juliocezarcarneiro/data-cleaning-template) | A reusable 10 step pandas workflow that writes a before and after quality report. One run cut missing cells from 25 to 2. | [Code](https://github.com/juliocezarcarneiro/data-cleaning-template) |
+| `Jun 2025` | [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) | Team project. Four models compared on 253,680 CDC survey responses. 91% accuracy, live as a web app. | [Demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Code](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model) |
 | `2025` | [Global Wealth and Wellbeing](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) | Team project. Interactive dashboard and maps comparing GDP, health spending and inequality across countries. | [Dashboard](https://juliocezarcarneiro.github.io/global-wealth-and-wellbeing/Dashboard/index.html) · [Code](https://github.com/juliocezarcarneiro/global-wealth-and-wellbeing) |
 
 **Currently building:** customer segmentation on 500k+ retail transactions, with RFM and market basket analysis ([in progress](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects-in-progress/e-commerce-conversion-analytics)). Coursework and foundations are in the [training archive](https://github.com/juliocezarcarneiro/data-analytics-learning).
