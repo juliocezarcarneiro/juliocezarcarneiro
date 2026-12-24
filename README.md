@@ -31,7 +31,7 @@ I'm a data analyst in Toronto. I help businesses find where margin is leaking an
 - [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model)<br>
   Team project. A model trained on 253,680 CDC survey responses, live as a web app.
 
-- [Data Cleaning Template](https://github.com/juliocezarcarneiro/data-cleaning-template)<br>
+- [Data Cleaning Template](https://github.com/juliocezarcarneiro/data-cleaner)<br>
   A reusable pandas workflow that leaves a before and after quality report.
 
 - [Training archive](https://github.com/juliocezarcarneiro/data-analytics-learning)<br>
@@ -49,6 +49,9 @@ I'm a data analyst in Toronto. I help businesses find where margin is leaking an
 
 - [Toronto subway delay explorer](https://juliocezarcarneiro.github.io/toronto-ttc-delays/)<br>
   Pick a TTC line, station or hour and see how much time is lost to delays there.
+
+- [Data cleaner](https://juliocezarcarneiro.github.io/data-cleaner/)<br>
+  Drop in a CSV or Excel file and get a clean copy and a health check back, without the file leaving your computer.
 
 <br>
 
