@@ -16,7 +16,7 @@ I help businesses find where margin is leaking and what to fix first.
 > Where the TTC subway lost 3,418 hours to delays, and what to fix first. [Delay explorer](https://juliocezarcarneiro.github.io/toronto-ttc-delays/)
 
 > [Restaurant Profitability](https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization)<br>
-> Found that food cost, not labour, took the margin from 43.6% to almost zero. [Tableau dashboard](https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary)
+> Found that food cost, not labour, took the margin from 43.6% to almost zero.
 
 > [Canada and Brazil Trade](https://github.com/juliocezarcarneiro/canada-brazil-trade-report)<br>
 > Showed where CAD $14.5B in trade is growing and which provinces and products to focus on. [Report](https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf)
