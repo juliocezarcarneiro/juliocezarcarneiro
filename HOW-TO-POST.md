@@ -4,8 +4,12 @@ Everything on github.com/juliocezarcarneiro comes from `README.md`. Keep it to o
 
 ## New project
 
-Add one line under Projects: the project name as a link, a colon, the result in one sentence, then one link to the dashboard or report. Keep three projects there. When a new one replaces another, move the old one to the Also line.
+Add two lines under Selected projects: the name as a link, then the result in one sentence with one link to the page or report. Keep four projects there. When a new one comes in, move the oldest to More work.
 
-## New note
+## Before it goes up
 
-Add a file in `notes/`, named `YEAR-MONTH-DAY-short-title.md`. Start it with `# Title`, a date line, then the text. Notes are not listed on the profile.
+Open the project and check that the number in the sentence is the number in its README today.
+
+## Archive
+
+Cards, notes and an old report that the profile no longer uses are in `archive/`.

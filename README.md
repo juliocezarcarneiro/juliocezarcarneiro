@@ -12,14 +12,17 @@ I help businesses find where margin is leaking and what to fix first.
 <summary>Selected projects</summary>
 <br>
 
+> [Toronto Subway Delays](https://github.com/juliocezarcarneiro/toronto-ttc-delays)<br>
+> Where the TTC subway lost 3,418 hours to delays, and what to fix first. [Delay explorer](https://juliocezarcarneiro.github.io/toronto-ttc-delays/)
+
 > [Restaurant Profitability](https://github.com/juliocezarcarneiro/operations-profitability-cost-optimization)<br>
-> Found why margin fell from 31.45% to 24.41% while sales held steady. [Tableau dashboard](https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary)
+> Found that food cost, not labour, took the margin from 43.6% to almost zero. [Tableau dashboard](https://public.tableau.com/app/profile/julio.carneiro/viz/OperationsProfitabilityCostOptimization/ExecutiveSummary)
 
 > [Canada and Brazil Trade](https://github.com/juliocezarcarneiro/canada-brazil-trade-report)<br>
 > Showed where CAD $14.5B in trade is growing and which provinces and products to focus on. [Report](https://github.com/juliocezarcarneiro/canada-brazil-trade-report/blob/main/reports/canada_brazil_trade_report.pdf)
 
-> [CFO Budget Dashboard](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow)<br>
-> Traced a $12.3M revenue gap against budget to Sales and Engineering. [Live dashboard](https://lookerstudio.google.com/reporting/7edc9bf7-a093-4a6d-af91-8fd97fbd6e49)
+> [Restaurant margin check](https://juliocezarcarneiro.github.io/restaurant-margin-check/)<br>
+> Enter one month of sales and costs and see where a restaurant loses margin. [Sample report](https://juliocezarcarneiro.github.io/restaurant-margin-check/sample.html)
 
 </details>
 
@@ -27,11 +30,14 @@ I help businesses find where margin is leaking and what to fix first.
 <summary>More work</summary>
 <br>
 
-> [Toronto Subway Delays](https://github.com/juliocezarcarneiro/toronto-ttc-delays)<br>
-> Where the TTC subway lost 3,418 hours to delays, and what to fix first.
+> [CFO Budget Dashboard](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow)<br>
+> Found flat revenue, 10% under budget for three years, and the two departments behind most of the gap. [Summary](https://github.com/juliocezarcarneiro/cfo-executive-dashboard-techflow/blob/main/reports/techflow-executive-summary.pdf)
+
+> [What sells together](https://github.com/juliocezarcarneiro/data-analytics-learning/tree/main/projects/online-retail-customers)<br>
+> A quarter of an online shop’s customers bring in 71% of its sales. Who they are, and what to offer them next.
 
 > [Early Diabetes Risk Prediction](https://github.com/juliocezarcarneiro/diabetes-risk-prediction-model)<br>
-> Team project. A model trained on 253,680 CDC survey responses, live as a web app.
+> Team project. A model trained on 253,680 CDC survey responses.
 
 > [Data Cleaning Template](https://github.com/juliocezarcarneiro/data-cleaner)<br>
 > A reusable pandas workflow that leaves a before and after quality report.
@@ -44,9 +50,6 @@ I help businesses find where margin is leaking and what to fix first.
 <details>
 <summary>Free tools</summary>
 <br>
-
-> [Restaurant margin check](https://juliocezarcarneiro.github.io/restaurant-margin-check/)<br>
-> Enter one month of sales and costs and see where margin leaks, against typical ranges for Canadian restaurants.
 
 > [Toronto subway delay explorer](https://juliocezarcarneiro.github.io/toronto-ttc-delays/)<br>
 > Pick a TTC line, station or hour and see how much time is lost to delays there.
